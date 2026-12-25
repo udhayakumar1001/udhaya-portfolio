@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Udhaya Kumar K — Software Test Engineer specializing in manual testing, Selenium automation, API testing and AI-driven QA." />
+  <title>Udhaya Kumar K | Software Test Engineer</title>
+  <style>
+    :root{--bg:#0b1020;--panel:#121a2e;--panel2:#17223a;--text:#eef3ff;--muted:#aab6d0;--accent:#70e1cf;--accent2:#8ea7ff;--line:rgba(255,255,255,.10);--max:1120px}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(ellipse at 80% 0%,#1b2b4a 0%,transparent 38%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:5;background:rgba(11,16,32,.82);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:.04em}.brand span{color:var(--accent)}.navlinks{display:flex;gap:25px;color:var(--muted);font-size:.92rem}.navlinks a:hover{color:var(--accent)}
+    .hero{padding:100px 0 82px;display:grid;grid-template-columns:1.4fr .8fr;gap:55px;align-items:center}.eyebrow{color:var(--accent);font-size:.82rem;font-weight:800;letter-spacing:.17em;text-transform:uppercase}
+    h1{font-size:clamp(2.8rem,6vw,5.2rem);line-height:1.04;letter-spacing:-.055em;margin:18px 0}.gradient{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{font-size:1.13rem;color:var(--muted);max-width:680px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:12px;font-weight:750;border:1px solid var(--line);transition:.2s}.primary{background:var(--accent);color:#07131b;border-color:var(--accent)}.btn:hover{transform:translateY(-2px)}.secondary:hover{border-color:var(--accent);color:var(--accent)}
+    .hero-card{padding:28px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(145deg,rgba(112,225,207,.12),rgba(142,167,255,.08));box-shadow:0 24px 70px rgba(0,0,0,.22)}
+    .monogram{width:76px;height:76px;border-radius:22px;display:grid;place-items:center;font-size:1.7rem;font-weight:900;color:#08151c;background:linear-gradient(135deg,var(--accent),var(--accent2));margin-bottom:20px}
+    .hero-card h3{margin:0 0 8px;font-size:1.35rem}.hero-card p{margin:0;color:var(--muted)}.quick{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}.quick div{padding:13px;background:rgba(255,255,255,.045);border-radius:13px}.quick b{display:block;color:var(--accent);font-size:1.15rem}.quick small{color:var(--muted)}
+    section{padding:76px 0;border-top:1px solid var(--line)}.section-head{margin-bottom:30px}.section-head h2{font-size:2.1rem;letter-spacing:-.035em;margin:5px 0}.section-head p{color:var(--muted);margin:0}
+    .about-grid,.two-col{display:grid;grid-template-columns:1.15fr .85fr;gap:22px}.card{background:rgba(18,26,46,.82);border:1px solid var(--line);border-radius:20px;padding:25px}.card h3{margin:0 0 10px}.card p{color:var(--muted);margin:0}.taglist{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}.tag{font-size:.85rem;color:#dbe5ff;padding:7px 11px;border:1px solid rgba(142,167,255,.22);background:rgba(142,167,255,.08);border-radius:999px}
+    .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.skill h3{font-size:1rem;color:var(--accent)}.skill p{font-size:.94rem}
+    .timeline{display:grid;gap:16px}.role{position:relative;padding-left:25px}.role:before{content:"";position:absolute;left:0;top:8px;width:9px;height:9px;background:var(--accent);border-radius:50%;box-shadow:0 0 0 5px rgba(112,225,207,.12)}.role:after{content:"";position:absolute;left:4px;top:25px;bottom:-20px;width:1px;background:var(--line)}.role:last-child:after{display:none}.role-top{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.role h3{margin:0}.date{color:var(--accent);font-size:.88rem;font-weight:700}.role .org{color:var(--muted);margin:3px 0 10px}.role ul{color:var(--muted);margin:0;padding-left:19px}.role li{margin:5px 0}
+    .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.project{display:flex;flex-direction:column;min-height:230px}.project .number{color:var(--accent);font-size:.8rem;font-weight:800;letter-spacing:.12em}.project h3{margin:13px 0 8px}.project p{color:var(--muted);font-size:.94rem}.project .taglist{margin-top:auto;padding-top:12px}
+    .edu{display:grid;grid-template-columns:1fr 1fr;gap:16px}.edu strong{display:block;font-size:1.05rem}.edu span{color:var(--muted)}
+    .contact{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center}.contact-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.contact-links a{padding:10px 13px;border:1px solid var(--line);border-radius:10px;color:var(--accent)}
+    footer{padding:28px 0;color:var(--muted);font-size:.88rem;border-top:1px solid var(--line)}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;padding:72px 0 60px}.about-grid,.two-col,.contact{grid-template-columns:1fr}.skills{grid-template-columns:repeat(2,1fr)}.projects{grid-template-columns:1fr 1fr}.navlinks{gap:13px;font-size:.82rem}}
+    @media(max-width:560px){.wrap{width:min(100% - 28px,var(--max))}.navlinks{display:none}.skills,.projects,.edu{grid-template-columns:1fr}section{padding:58px 0}h1{font-size:3rem}.hero{padding-top:62px}}
+  </style>
+</head>
+<body>
+<header><nav class="wrap"><a class="brand" href="#home">UDHAYA<span>.</span></a><div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#work">Work</a><a href="#contact">Contact</a></div></nav></header>
+<main>
+  <div class="wrap hero" id="home">
+    <div>
+      <div class="eyebrow">Software Test Engineer · Chennai, India</div>
+      <h1>Quality is built<br/>with <span class="gradient">curiosity.</span></h1>
+      <p class="lead">I'm Udhaya Kumar K — a Software Test Engineer with 3+ years of experience across manual testing, Selenium–Java automation, API, security and performance testing, and AI-driven QA workflows.</p>
+      <div class="actions"><a class="btn primary" href="#contact">Let's connect ↗</a><a class="btn secondary" href="assets/Udhaya_Kumar_Resume.pdf" download>Download resume ↓</a></div>
+    </div>
+    <aside class="hero-card"><div class="monogram">UK</div><h3>Udhaya Kumar K</h3><p>Manual & Automation Testing · AI-Driven QA</p><div class="quick"><div><b>3+ years</b><small>QA experience</small></div><div><b>Web + Mobile</b><small>Testing coverage</small></div><div><b>API · Security</b><small>Quality engineering</small></div><div><b>GenAI</b><small>QA workflows</small></div></div></aside>
+  </div>
+
+  <section id="about"><div class="wrap"><div class="section-head"><div class="eyebrow">A little about me</div><h2>Testing beyond the checklist.</h2><p>Quality engineering with a customer-first mindset.</p></div>
+    <div class="about-grid"><div class="card"><p>Results-driven and customer-centric Software Test Engineer experienced across the SDLC/STLC — from requirement analysis and test planning through UAT, release sign-off and client implementation. I work across web, Android and iOS products, combining thoughtful manual testing with automation and AI-assisted workflows.</p><br/><p>I value clear communication, ownership and collaboration, and enjoy turning complex requirements into practical test coverage and dependable releases.</p></div>
+    <div class="card"><h3>What I bring</h3><div class="taglist"><span class="tag">Quality mindset</span><span class="tag">Ownership</span><span class="tag">Client communication</span><span class="tag">Problem solving</span><span class="tag">Agile / Scrum</span><span class="tag">Continuous learning</span></div></div></div>
+  </div></section>
+
+  <section id="skills"><div class="wrap"><div class="section-head"><div class="eyebrow">Technical toolkit</div><h2>Skills & capabilities</h2><p>Tools and practices I use to help ship reliable software.</p></div>
+    <div class="skills">
+      <div class="card skill"><h3>01 / Manual Testing</h3><p>Functional, regression, smoke, sanity, exploratory, integration, system, UAT, mobile and cross-browser testing; test planning, scenarios, cases, RTM and defect lifecycle.</p></div>
+      <div class="card skill"><h3>02 / Automation</h3><p>Selenium WebDriver, Java, TestNG, Maven, Cucumber BDD, Page Object Model, data-driven testing, Git and GitHub.</p></div>
+      <div class="card skill"><h3>03 / API, Security & Performance</h3><p>Postman, REST API testing, Burp Suite security testing, Apache JMeter load and performance testing.</p></div>
+      <div class="card skill"><h3>04 / AI & GenAI</h3><p>Prompt engineering, AI agent creation, AI-assisted test case and script generation, custom AI skills and workflow automation.</p></div>
+      <div class="card skill"><h3>05 / Data & Reporting</h3><p>SQL, MySQL, Excel, Power BI, Tableau, Talend ETL, test reporting and dashboards.</p></div>
+      <div class="card skill"><h3>06 / Process & Delivery</h3><p>Agile, Scrum, requirement analysis, release management, stakeholder management and client communication.</p></div>
+    </div>
+  </div></section>
+
+  <section id="experience"><div class="wrap"><div class="section-head"><div class="eyebrow">Career journey</div><h2>Experience</h2><p>Roles and contributions from my professional journey.</p></div>
+    <div class="card timeline">
+      <article class="role"><div class="role-top"><h3>Software Engineer – Testing</h3><span class="date">Dec 2023 – Present</span></div><div class="org">SIERRA ODC Private Limited · Coimbatore · eFacility CAFM / Building Management Software</div><ul><li>Partner with clients to gather requirements, analyse feasibility and impact, and support design and release validation.</li><li>Perform manual testing across web, Android and iOS; prepare AI-assisted test scenarios and cases; manage defects in Jira through closure.</li><li>Support on-site client implementations, environment setup, manual deployment, release testing and product demos.</li><li>Build Selenium + Java automation frameworks and perform API, security and performance testing using Postman, Burp Suite and JMeter.</li><li>Create Power BI productivity dashboards and AI agents to support test case creation, automation script preparation and STLC workflows.</li><li>Lead client meetings and monthly governance calls, reinforcing transparency and accountability.</li></ul></article>
+      <article class="role"><div class="role-top"><h3>Data Analyst</h3><span class="date">Sep 2022 – Dec 2022</span></div><div class="org">Pratian Technologies · Bengaluru</div><ul><li>Delivered Carbon Emission Analytics using SQL, Power BI, Tableau, Talend ETL and Python, turning raw data into actionable insights.</li></ul></article>
+      <article class="role"><div class="role-top"><h3>Programmer Analyst Trainee</h3><span class="date">Feb 2022 – Jul 2022</span></div><div class="org">Cognizant Technology Solutions · Chennai</div><ul><li>Built Selenium frameworks using Java, TestNG, Maven and Cucumber BDD for e-commerce pricing modules with CI/CD integration.</li><li>Automated REST API validations and an EMI calculator project with dynamic, data-driven test data.</li></ul></article>
+    </div>
+  </div></section>
+
+  <section id="work"><div class="wrap"><div class="section-head"><div class="eyebrow">Selected work</div><h2>Project highlights</h2><p>Representative work based on the projects and responsibilities in my resume.</p></div>
+    <div class="projects">
+      <article class="card project"><div class="number">PROJECT 01</div><h3>eFacility CAFM Quality Engineering</h3><p>Web and mobile release validation for a building management platform, including manual, regression and UAT testing, client implementation support and defect management.</p><div class="taglist"><span class="tag">Manual QA</span><span class="tag">UAT</span><span class="tag">Jira</span></div></article>
+      <article class="card project"><div class="number">PROJECT 02</div><h3>Selenium + Java Automation</h3><p>Automation framework work for e-commerce pricing modules, with reusable framework practices and dynamic, data-driven test coverage.</p><div class="taglist"><span class="tag">Selenium</span><span class="tag">Java</span><span class="tag">TestNG</span><span class="tag">Cucumber</span></div></article>
+      <article class="card project"><div class="number">PROJECT 03</div><h3>AI-Assisted QA Workflows</h3><p>Applied prompt engineering and created AI agents to assist test case generation, automation script preparation and day-to-day STLC workflows.</p><div class="taglist"><span class="tag">GenAI</span><span class="tag">Prompting</span><span class="tag">AI Agents</span></div></article>
+      <article class="card project"><div class="number">PROJECT 04</div><h3>Carbon Emission Analytics</h3><p>Worked on analytics using SQL, Power BI, Tableau, Talend ETL and Python to transform source data into business insights.</p><div class="taglist"><span class="tag">SQL</span><span class="tag">Power BI</span><span class="tag">Talend</span></div></article>
+      <article class="card project"><div class="number">QUALITY PRACTICE</div><h3>API, Security & Performance</h3><p>Validated REST APIs and explored security and load/performance testing as part of a broader quality engineering approach.</p><div class="taglist"><span class="tag">Postman</span><span class="tag">Burp Suite</span><span class="tag">JMeter</span></div></article>
+      <article class="card project"><div class="number">REPORTING</div><h3>QA Productivity Dashboards</h3><p>Created Power BI productivity dashboards to support analysis and client discussions.</p><div class="taglist"><span class="tag">Power BI</span><span class="tag">Reporting</span></div></article>
+    </div>
+  </div></section>
+
+  <section id="education"><div class="wrap"><div class="section-head"><div class="eyebrow">Learning foundation</div><h2>Education & certifications</h2></div>
+    <div class="edu"><div class="card"><strong>Bachelor of Engineering</strong><span>Anna University · Sri Sairam Engineering College, Chennai<br/>2018 – 2022 · 80%</span></div><div class="card"><strong>Certifications</strong><span>Programmer Analyst Trainee – Cognizant<br/>Data Analytics – Skillassure<br/>Introduction to SQL – Simplilearn<br/>Business Intelligence (BI) Fundamentals</span></div></div>
+  </div></section>
+
+  <section id="contact"><div class="wrap contact"><div><div class="eyebrow">Get in touch</div><h2 style="font-size:2.3rem;line-height:1.2;margin:10px 0">Let's build quality<br/><span class="gradient">into every release.</span></h2><p style="color:var(--muted)">Interested in Software Testing, QA Automation or AI-driven quality engineering opportunities? I'd be happy to connect.</p></div>
+    <div class="card"><h3>Udhaya Kumar K</h3><p>Chennai, Tamil Nadu, India</p><div class="contact-links"><a href="mailto:udhayakj2001@gmail.com">Email me ↗</a><a href="tel:+918870991424">Call me ↗</a></div><p style="font-size:.82rem;margin-top:17px">LinkedIn: add your profile URL here before publishing.</p></div>
+  </div></section>
+</main>
+<footer><div class="wrap"><span>© <span id="year"></span> Udhaya Kumar K</span><span>Designed for quality. Built for the web.</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
